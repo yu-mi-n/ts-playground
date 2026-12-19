@@ -1,0 +1,9 @@
+export const todoInput = document.getElementById("todoInput") as HTMLInputElement;
+export const addBtn = document.getElementById("addBtn") as HTMLButtonElement;
+export const todoList = document.getElementById("todoList") as HTMLUListElement;
+export const remainingEl = document.getElementById("remaining") as HTMLParagraphElement;
+export const filterAll = document.getElementById("filterAll") as HTMLButtonElement;
+export const filterActive = document.getElementById("filterActive") as HTMLButtonElement;
+export const filterCompleted = document.getElementById("filterCompleted") as HTMLButtonElement;
+export const clearCompletedBtn = document.getElementById("clearCompletedBtn") as HTMLButtonElement;
+export const errorEl = document.getElementById("error") as HTMLElement;
